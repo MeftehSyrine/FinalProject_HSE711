@@ -1,0 +1,1 @@
+Using R, analyzed TCGA-BRCA RNA-sequencing and clinical data to investigate the expression patterns of NFKB1, IDO1, and inflammatory cytokines across breast cancer subtypes and clinical stages, exploring their potential associations with inflammatory signaling and immune suppression in the tumor microenvironment.
